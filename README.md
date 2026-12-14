@@ -46,7 +46,7 @@
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/satyam-code45/workwave.git
+git clone https://github.com/satyam45-dev/workwave.git
 cd workwave
 pnpm install
 ```
@@ -112,7 +112,7 @@ git commit -m "Add new feature"
 git push origin feature/my-feature
 ```
 
-Then open a [pull request](https://github.com/satyam-code45/workwave/pulls).
+Then open a [pull request](https://github.com/satyam45-dev/workwave/pulls).
 
 ---
 
@@ -124,6 +124,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 🙋‍♂️ Author
 
-Built with ❤️ by [Satyam](https://github.com/satyam-code45)
+Built with ❤️ by [Satyam](https://github.com/satyam45-dev)
 
 > Feel free to ⭐ the repo if you found this helpful!
